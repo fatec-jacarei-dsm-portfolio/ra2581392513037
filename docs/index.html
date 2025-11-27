@@ -1,24 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio - Henrique Almeida</title>
     <link rel="stylesheet" href="lib/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
-    
+
     <link rel="apple-touch-icon" sizes="180x180" href="imagens/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="imagens/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="imagens/favicon-16x16.png">
     <link rel="icon" href="imagens/favicon.ico" type="image/x-icon">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js" defer></script>
 </head>
+
 <body>
- <canvas id="matrix-canvas"></canvas>
+    <canvas id="matrix-canvas"></canvas>
     <header>
         <nav>
             <ul>
@@ -52,7 +55,9 @@
             <h2>Sobre Mim</h2>
             <div class="sobre-conteudo">
                 <p>
-                    Como estudante do 2° semestre de Análise e Desenvolvimento de Sistemas Multiplataforma, dediquei este espaço para apresentar minha evolução. Navegue pelos meus projetos e trabalhos para conferir minhas principais habilidades técnicas.
+                    Como estudante do 2° semestre de Análise e Desenvolvimento de Sistemas Multiplataforma, dediquei
+                    este espaço para apresentar minha evolução. Navegue pelos meus projetos e trabalhos para conferir
+                    minhas principais habilidades técnicas.
                 </p>
                 <div class="habilidades">
                     <h3>Minhas Habilidades:</h3>
@@ -72,36 +77,98 @@
 
         <section id="projetos">
             <h2>Projetos</h2>
-            <div class="container-projetos">
-                <div class="card-projeto reveal">
-                    <img src="imagens/projeto1.png" alt="Imagem do Projeto 1">
-                    <h3>Fatrek</h3>
-                    <p>
-                        Fatreck é uma ferramenta online que ajuda professores a gerenciar e compartilhar os horários e salas de aula. Assim, os alunos podem acessar a plataforma para encontrar a sala de aula de forma rápida e eficiente.
-                    </p>
-                    <div class="tecnologias">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>JavaScript</span>
-                        <span>Nodejs</span>
-                        <span>Figma</span>
-                    </div>
-                    <a href="https://github.com/CRIMS0NC0DE/abp-2025-1" target="_blank">Ver Código</a>
-                </div>
 
-                <div class="card-projeto reveal">
-                    <img src="imagens/projeto2.jpg" alt="Imagem do Projeto 2">
-                    <h3>Mega-Sena Clone</h3>
-                    <p>
-                        O "Mega-Sena Clone" é uma aplicação web full-stack desenvolvida com o objetivo de oferecer uma plataforma eficiente para a consulta dos resultados da Mega-Sena.
-                    </p>
-                    <div class="tecnologias">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                        <span>JavaScript</span>
-                        <span>Nodejs</span>
+            <div class="categoria-projeto reveal">
+                <h3 class="titulo-categoria">Projetos Acadêmicos</h3>
+                <div class="container-projetos">
+                    
+                    <div class="card-projeto">
+                        <img src="imagens/projeto1.png" alt="Imagem do Projeto Fatrek">
+                        <h3>Fatrek</h3>
+                        <p>
+                            Fatrek é uma ferramenta online que ajuda professores a gerenciar e compartilhar os horários
+                            e salas de aula.
+                        </p>
+                        <p class="contribuicao">
+                            <strong>Minha Contribuição:</strong> Desenvolvi a
+                            interface de importação de CSV usando React e a integração com a API de horários.
+                        </p>
+                        <div class="tecnologias">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Nodejs</span>
+                            <span>Figma</span>
+                        </div>
+                        <a href="https://github.com/CRIMS0NC0DE/abp-2025-1" target="_blank">Ver Código</a>
                     </div>
-                    <a href="https://github.com/rickshf/MegaSenaClone" target="_blank">Ver Código</a>
+
+                    <div class="card-projeto">
+                        <img src="imagens/projeto-limnologia.jpg" alt="Visualização de Dados Limnológicos" onerror="this.src='https://placehold.co/600x400?text=Dados+Limnologicos'">
+                        <h3>Dados Limnológicos</h3>
+                        <p>
+                            Aplicação web para visualização interativa de dados limnológicos e meteorológicos de reservatórios (SIMA), com filtros e consultas personalizadas.
+                        </p>
+                        <p class="contribuicao">
+                            <strong>Minha Contribuição:</strong> Desenvolvi a funcionalidade completa da página de Exportação de Dados e atuei na construção da API no Back-end.
+                        </p>
+                        <div class="tecnologias">
+                            <span>TypeScript</span>
+                            <span>Node.js</span>
+                            <span>PostgreSQL</span>
+                            <span>Docker</span>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Figma</span>
+                        </div>
+                        <a href="https://github.com/CRIMS0NC0DE/abp-2025-2" target="_blank">Ver Código</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="categoria-projeto reveal">
+                <h3 class="titulo-categoria">Projetos Pessoais</h3>
+                <div class="container-projetos">
+                    <div class="card-projeto">
+                        <img src="imagens/projeto2.jpg" alt="Imagem do Projeto Mega-Sena">
+                        <h3>Mega-Sena Clone</h3>
+                        <p>
+                            Aplicação web full-stack para consulta eficiente dos resultados da Mega-Sena.
+                        </p>
+                        <p class="contribuicao">
+                            <strong>Minha Contribuição:</strong> Criei toda a lógica de front-end para consumir a
+                            API da caixa e estilizei a página.
+                        </p>
+                        <div class="tecnologias">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Nodejs</span>
+                        </div>
+                        <a href="https://github.com/rickshf/MegaSenaClone" target="_blank">Ver Código</a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="outras-infos">
+            <h2>Outras Informações</h2>
+            <div class="infos-grid reveal">
+                <div class="info-item">
+                    <h3><i class="fas fa-graduation-cap"></i> Formação Acadêmica</h3>
+                    <p><strong>Desenvolvimento de Software Multiplataforma</strong><br>Fatec Jacareí (2025 - Presente)
+                    </p>
+                </div>
+                <div class="info-item">
+                    <h3><i class="fas fa-gamepad"></i> Hobbies & Interesses</h3>
+                    <p>Além de codar, gosto de jogar xadrez e futebol, ler ficção científica, andar de bike.
+                    </p>
+                </div>
+                <div class="info-item">
+                    <h3><i class="fas fa-language"></i> Idiomas</h3>
+                    <p>Português (Nativo)<br>Inglês (Intermediário/Avançado)</p>
                 </div>
             </div>
         </section>
@@ -109,17 +176,13 @@
         <section id="blog">
             <h2>Blog</h2>
             <p>Um espaço para compartilhar ideias, estudos e projetos em andamento.</p>
-            <div id="blog-posts-list" class="container-projetos">
-                </div>
+            <div id="blog-posts-list" class="container-projetos"></div>
         </section>
 
         <section id="contato">
             <h2>Vamos Conversar?</h2>
-            <p>Estou sempre aberto a novas oportunidades e conexões. Entre em contato!</p>
+            <p>Conecte-se comigo nas redes profissionais.</p>
             <div class="links-contato">
-                <a href="mailto:almeidah1945@gmail.com" target="_blank">
-                    <i class="fas fa-envelope"></i> E-mail
-                </a>
                 <a href="https://www.linkedin.com/in/rickshf/" target="_blank">
                     <i class="fab fa-linkedin"></i> LinkedIn
                 </a>
@@ -144,4 +207,5 @@
     <a href="#" id="scrollTopBtn" title="Voltar ao topo">&#8679;</a>
     <script src="js/script.js"></script>
 </body>
+
 </html>
